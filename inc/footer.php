@@ -61,8 +61,8 @@
 <!-- Footer-->
 <footer class="py-5 bg-dark">
             <div class="container">
-              <p class="m-0 text-center text-white">Copyright &copy; <?php echo date('Y') ?> Carlos Martinez</p>
-              <p class="m-0 text-center text-white">Developed by: <a href="https://www.canva.com/design/DAFsfcQ2O8U/O1QYOouWzzZYTbWYblTiLQ/edit?utm_content=DAFsfcQ2O8U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">TECHSOLUTIONS</a></p>
+              <p class="m-0 text-center text-white">Derechos de Autor &copy; <?php echo date('Y') ?>  Yurys Pereira | Edisolander Cardenas</p>
+              <p class="m-0 text-center text-white">Desarrollado por: <a href="https://www.canva.com/design/DAGw2Ng15R0/70oC6BFn-r7A7t1oIhvyew/edit">YURYS PEREIRA EDISOLANDER CARDENAS</a></p>
           </div>
         </footer>
 

@@ -56,9 +56,9 @@
   })
 </script>
 <footer class="main-footer text-sm">
-        <strong>Copyright <?php echo date('Y') ?> Carlos Martinez</strong>
+        <strong>Derechos de Autor <?php echo date('Y') ?> Yurys Pereira | Edisolander Cardenas</strong>
         <div class="float-right d-none d-sm-inline-block">
-          <b>Developed by: <a href="https://www.canva.com/design/DAFsfcQ2O8U/O1QYOouWzzZYTbWYblTiLQ/edit?utm_content=DAFsfcQ2O8U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank">TECHSOLUTIONS</a></b>
+          <b>Desarrollado por: <a href="https://www.canva.com/design/DAGw2Ng15R0/70oC6BFn-r7A7t1oIhvyew/edit" target="_blank">YURYS PEREIRA | EDISOLANDER CARDENAS</a></b>
         </div>
       </footer>
     </div>
